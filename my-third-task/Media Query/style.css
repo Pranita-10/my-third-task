@@ -1,0 +1,58 @@
+/* Base Styles - Mobile First (0 - 599px) */
+body {
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 10px;
+  font-size: 16px;
+  background:linear-gradient(rgb(91, 158, 236),pink);
+  color: #333;
+}
+
+header, footer {
+  background-color: #1e3f8c;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+.container {
+  margin-top: 1rem;
+}
+
+.content {
+  background-color: #f1ecec;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.content h2, .content h3 {
+  color: #0a8f96;
+}
+
+.content ul {
+  padding-left: 20px;
+}
+
+pre {
+  background-color: #eee;
+  padding: 1rem;
+  border-radius: 5px;
+  overflow-x: auto;
+}
+
+/* Mobile devices (up to 599px wide) */
+@media (max-width: 599px) {
+  body {
+    font-size: 15px;
+  }
+}
+
+/* Desktop devices (1024px wide and above) */
+@media (min-width: 1024px) {
+  body {
+    font-size: 15px;
+  }
+}
+
+
+

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Responsive Web Design</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Responsive Design
+  </header>
+
+  <main class="container">
+    <section class="content">
+      <h2>What is Responsive Web Design?</h2>
+      <p>
+        Responsive Web Design is an approach to web design that makes web pages render well on a variety of
+        devices and window or screen sizes — from small mobile phones to large desktop monitors.
+      </p>
+
+      <h3>🧩 Key Features of Responsive Design:</h3>
+      <ul>
+        <li>
+          <strong>Flexible Grids & Layouts:</strong>
+          Layouts are built using percentage-based widths rather than fixed pixel sizes. This ensures elements scale proportionally as the screen size changes.
+        </li>
+        <li>
+          <strong>Scalable Images & Media:</strong>
+          Images are sized using relative units like <code>max-width: 100%</code> so they automatically scale down within their containers.
+        </li>
+        <li>
+          <strong>Media Queries:</strong>
+          A feature of CSS that applies different styles depending on the device’s characteristics like width, resolution, or orientation.
+        </li>
+      </ul>
+
+      <h3>📐 How Media Queries Work</h3>
+      <p>
+        Media queries let you apply CSS rules conditionally. For example:
+      </p>
+      <pre><code>@media (max-width: 600px) {
+  body {
+    font-size: 16px;
+  }
+}</code></pre>
+
+      <p>This rule applies only when the screen width is 600px or less.</p>
+
+      <h3>📊 Why Use All These Features Together?</h3>
+      <p>
+        Using flexible layouts, scalable media, and media queries together ensures your website:
+      </p>
+      <ul>
+        <li>Adapts to all screen sizes</li>
+        <li>Loads quickly and performs well</li>
+        <li>Provides a great user experience on every device</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Responsive Web Design</p>
+  </footer>
+
+</body>
+</html>
